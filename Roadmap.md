@@ -1,0 +1,32 @@
+These items will be released in future versions of cobertura.
+## Cobertura (2.1.0)
+### Quiet mode
+Adding a -q tag would set cobertura to not output anything. It has been requested multiple times and I think that it is not a bad feature. This will be available for all targets (instrument, report, merge, etc.) In some locations we are doing System.println which should be changed to use loggers. I believe we need to write a custom logger and not use the log4j api to remove any dependencies in the log4j jar. Worst possible situation we could do System.setOut|Error to a random or null PrintStream, or redirect to a file.
+
+### Default Coverage Annotation
+In 2.0 we introduce annotations for cobertura to ignore instrumenting. By default we want to set at least one annotation (something like @CoberturaIgnoreInstrument), that way people will not need to specify the annotation argument.
+
+### Maven migration
+Currently you are working on that  :-) . (In Progress: Jose Rozanec and Steve)
+
+### Github page fixup
+Fix the github page to have a README.md file that looks nice. (Done: Jose Rozanec)
+
+### Adding JDK 8 junit (lambda expression)
+We should get a jump start on this as it is critical to migrate to the latest version. (This might require us changing our ASM version to 5.0 which is still in beta stage).
+
+### Adding JDK 6/5 junit
+I want to make sure that cobertura does not break backward compatibility and works on JDK 6 and 5 if possible. (In progress: Steve)
+
+### Adding Findbugs/PMD/CPD
+These tools should help with removing potential bugs or bad code.
+
+### Minor junit cleanup
+The junits I wrote were kind of ugly and could use a cleanup. Currently I have entire .java and .groovy files stored as strings and written to files. When we switch to maven I would like this to change and we instead create those files in the test/resources folder instead and make them available. Also hopefully remove any ugly code I have that is specific for my local environment. I believe I have the default tempDir set to "/tmp" which is *nix only.
+
+## Future Releases (2.2.0+)
+### Memory improvement
+Currently we store all the cobertura results as an int array and it keeps track of the number of lines executed. I believe if people do not care about how many times a line was executed and only care about if the code was executed, instead switching to a boolean array would be a lot cleaner and friendlier on memory and (possibly but highly unlikely) speed.
+
+### Make cleaner website
+The website could use a more modern look-and-feel. (In progress: Steve http://cobertura.github.io/cobertura/)
