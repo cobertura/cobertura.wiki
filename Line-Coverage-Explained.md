@@ -34,19 +34,24 @@ if (x == 0) {
   System.out.println("X is invalid");
 }
 ```
+* In the situtation above, let us say we pass in a value of 0 the first time and 1 the second time. This is the coverage:
+![](images/s21.png)
+
+As you can tell the middle if statement gets executed, however it has a read marker because the if statement never is -1.
 
 ## Scenario 3 - One line if statements
 ```java
 if (x == 0) System.out.println("X is zero");
 ```
+* Let us say you pass in a value of 1. This is the coverage:
+![](images/s31.png)
 
 ## Scenario 4 - Special if statement [(Boolean) ? (true) : (false) ]
 ```java
 boolean isZero = (x == 0) ? true : false;
 ```
-
-
-
+* This is similar to how the single line if statement works in scenario 3. Let us say we pass in a value of 1. This is the coverage:
+![](images/s31.png)
 
 ## Scenario 5 - Multiple Elements in If Statement (And Operator)
 ```java
@@ -64,6 +69,7 @@ if (x == 0 || x == 1) {
 } else {
   System.out.println("X is not either 0 or 1.");
 }
+```
 # While Statements
 
 # For-Loops
