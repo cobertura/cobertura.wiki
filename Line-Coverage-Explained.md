@@ -70,8 +70,37 @@ if (x == 0 || x == 1) {
   System.out.println("X is not either 0 or 1.");
 }
 ```
-# While Statements
+# While and Do-While Statements
+## Scenario 1
+```java
+int x = 0;
+while(x != 5) {
+  x++;
+}
+```
+## Scenario 2
+```java
+int x = 0;
+do{
+  x++;
+}while(x != 5);
+```
 
 # For-Loops
+```java
+for (int x = 0; x < 5; x++) {
+  System.out.println(x);
+}
+```
 
 # Foreach Loops
+A for-each loop iterates though each element in a list. Let us say we have this example:
+```java
+List<String> x = new ArrayList<String>();
+x.add("Hello");
+x.add("World");
+for(String element : x ) {
+  System.out.println(element);
+}
+```
+Info: The way this type of loop is pronounced is "For each String in x".
