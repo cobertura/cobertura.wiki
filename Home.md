@@ -1,34 +1,29 @@
-# Welcome to the cobertura wiki!
-
 ## Download latest release:
-(https://sourceforge.net/projects/cobertura/files/cobertura/)
+https://sourceforge.net/projects/cobertura/files/cobertura/
 
-# Executing cobertura
-### Ant
-(https://github.com/cobertura/cobertura/wiki/Ant-Task-Reference)
+## Executing cobertura
+Cobertura can be executed via
 
-### Command line (Shell, CMD)
-(https://github.com/cobertura/cobertura/wiki/Command-Line-Reference)
+[Ant](https://github.com/cobertura/cobertura/wiki/Ant-Task-Reference)
 
-### Maven
-(http://mojo.codehaus.org/cobertura-maven-plugin/plugin-info.html)
+[Command line (Shell, CMD)](https://github.com/cobertura/cobertura/wiki/Command-Line-Reference)
 
-
-## There have been some questions as to how cobertura coverage annotations work:
-### [Coverage Annotations](https://github.com/cobertura/cobertura/wiki/Coverage-Annotations)
+[Maven](http://mojo.codehaus.org/cobertura-maven-plugin/plugin-info.html)
 
 ## Examining line coverage:
-### [Line Coverage Explained]((https://github.com/cobertura/cobertura/wiki/line-coverage-explained)
+If you would like to learn how cobertura line coverage works, please visit:
+[Line Coverage Explained]((https://github.com/cobertura/cobertura/wiki/line-coverage-explained) wiki page.
 
 ## Cool companies!
-### If you are a company that uses cobertura, we would like to thank you by adding you to our wiki page!
-(https://github.com/cobertura/cobertura/wiki/Projects-Companies-that-use-cobertura)
+If you are a company that uses cobertura, we would like to thank you by adding an image of your company logo to our wiki page!
+
+[Companies who use cobertura](https://github.com/cobertura/cobertura/wiki/Projects-Companies-that-use-cobertura)
 
 ## The future of cobertura
-### [Roadmap](https://github.com/cobertura/cobertura/wiki/Roadmap)
+[Roadmap](https://github.com/cobertura/cobertura/wiki/Roadmap)
 
 ## Trouble?
-### (https://github.com/cobertura/cobertura/wiki/FAQ)
+[FAQ](https://github.com/cobertura/cobertura/wiki/FAQ)
 
 ## Need support? Please visit the FAQ page before creating a bug.
-### [Support page](https://github.com/cobertura/cobertura/wiki/Support)
+[Support page](https://github.com/cobertura/cobertura/wiki/Support)
