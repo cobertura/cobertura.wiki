@@ -87,3 +87,6 @@ try {
 }
 ```
 We are looking for a better alternative to this. Feel free to send us your suggestions.
+
+### Cobertura Annotations
+There have been several questions as to how the new cobertura annotations can be utilized by everyone. Here is a simple wiki page on how to implement this new feature https://github.com/cobertura/cobertura/wiki/Coverage-Annotations . (Note: This is available in cobertura 2.0 and above).  
