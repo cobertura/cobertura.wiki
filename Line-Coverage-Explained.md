@@ -1,3 +1,5 @@
+WIP: Please understand that this page is still a work in progress.
+
 There have been a lot of concerns about how the way cobertura handles things like switch, if, while, etc. statements. This wiki is designed to explain the branch coverage that cobertura uses on certain statements.
 NOTE: These are subject to change and an update to this wiki page will be provided. Please understand that the jdk team could at any time alter the byte code so certain statements work more efficiently which could alter the code coverage percentages.
 
