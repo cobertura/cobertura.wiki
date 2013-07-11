@@ -21,6 +21,9 @@ These tools should help with removing potential bugs or bad code. (Done: Jose Ro
 ### Minor junit cleanup
 The junits I wrote were kind of ugly and could use a cleanup. Currently I have entire .java and .groovy files stored as strings and written to files. When we switch to maven I would like this to change and we instead create those files in the test/resources folder instead and make them available. Also hopefully remove any ugly code I have that is specific for my local environment. I believe I have the default tempDir set to "/tmp" which is *nix only. (In Progress: Steve)
 
+### Ability to enable/disable code complexity calculator.
+It would be nice to give people the option to add/remove the complexity calculator, that way on a report, they do not need to encounter any parsing exceptions that occur from javancss or javacc.
+
 ## Future Releases (2.2.0+)
 ### Memory improvement
 Currently we store all the cobertura results as an int array and it keeps track of the number of lines executed. I believe if people do not care about how many times a line was executed and only care about if the code was executed, instead switching to a boolean array would be a lot cleaner and friendlier on memory and (possibly but highly unlikely) speed.
@@ -29,4 +32,4 @@ Currently we store all the cobertura results as an int array and it keeps track 
 Adding a -q tag would set cobertura to not output anything. It has been requested multiple times and I think that it is not a bad feature. This will be available for all targets (instrument, report, merge, etc.) In some locations we are doing System.println which should be changed to use loggers. I believe we need to write a custom logger and not use the log4j api to remove any dependencies in the log4j jar. Worst possible situation we could do System.setOut|Error to a random or null PrintStream, or redirect to a file.
 
 ### Make cleaner website
-The website could use a more modern look-and-feel. (In progress: Steve http://cobertura.github.io/cobertura/)
+The website could use a more modern look-and-feel. (Done: Steve)
