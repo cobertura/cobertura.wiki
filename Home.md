@@ -12,7 +12,7 @@ Cobertura can be executed via
 
 ## Examining line coverage:
 If you would like to learn how cobertura line coverage works, please visit:
-[Line Coverage Explained]((https://github.com/cobertura/cobertura/wiki/line-coverage-explained) wiki page.
+[Line Coverage Explained](https://github.com/cobertura/cobertura/wiki/line-coverage-explained) wiki page.
 
 ## Cool companies!
 If you are a company that uses cobertura, we would like to thank you by adding an image of your company logo to our wiki page!
