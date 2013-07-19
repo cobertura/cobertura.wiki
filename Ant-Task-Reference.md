@@ -65,6 +65,47 @@ Example:
 	</instrumentationClasspath>
 </cobertura-instrument>
 ```
+
+There were two new arguments that were added to the cobertura-instrument target.
+
+### Ignore Trivial
+Ignore trivial allows the ability to exclude constructors/methods that contain one line of code. Some examples include a call to a super constrctor only, getter/setter methods, etc. To include the ignore trivial argument add the following:
+```xml
+<cobertura-instrument ignoreTrivial="true" />
+```
+
+### Ignore Method Annotation
+Ignore Method Annotation allows the exclusion of certain methods from being instrumented based on an annotation. In order to get this to work, first an annotation must be created:
+```java
+package foo.bar;
+
+public @interface CoberturaIgnore{}
+```
+A simple one like this is good enough. Next we want to add this to each method we want excluded. Please note this does WILL NOT work at the class level:
+WILL WORK:
+```java
+public class Foo {
+  @CoverageIgnore
+  public void bar() {...}
+}
+```
+
+WILL NOT WORK:
+```java
+@CoverageIgnore
+public class Foo {
+  public void bar() {...}
+}
+```
+
+Finally adding the annotation to the cobertura-instrument task:
+```xml
+<cobertura-instrument>
+  <ignoreMethodAnnotation annotationName="foo.bar.CoverageIgnore"/>
+</cobertura-instrument>
+```
+Please note that the package and the annotation name are both required in order for cobertura to properly exclude the method.
+
 ## Running Tests
 Here's an example call to the JUnit ant task that has been modified to work with Cobertura. Important settings are highlighted in blue.
 
