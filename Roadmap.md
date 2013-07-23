@@ -4,7 +4,7 @@ These items will be released in future versions of cobertura.
 In 2.0 we introduce annotations for cobertura to ignore instrumenting. By default we want to set at least one annotation (something like @CoberturaIgnoreInstrument), that way people will not need to specify the annotation argument. (In Progress: Steve)
 
 ### Maven migration
-Currently you are working on that. (Done: Jose Rozanec and Steve)
+Migrate project from Ant to Maven. (Done: Jose Rozanec and Steve)
 
 ### Github page fixup
 Fix the github page to have a README.md file that looks nice. (Done: Jose Rozanec)
