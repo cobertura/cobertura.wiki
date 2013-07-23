@@ -1,5 +1,5 @@
 ## How to contribute?
-Dream! Drop us ideas about new Cobertura features and improvements to the mailing list!
+Dream about how Cobertura could be! Drop us ideas about new Cobertura features and improvements to the mailing list!
 
 ### Do you have just some free minutes?
 * Contribute by fixing Findbugs and PMD issues
