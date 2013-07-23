@@ -1,6 +1,9 @@
 ## Download latest release:
 https://sourceforge.net/projects/cobertura/files/cobertura/
 
+## Contribute
+Check [how to contribute to Cobertura](https://github.com/cobertura/cobertura/wiki/How-to-contribute)
+
 ## Executing cobertura
 Cobertura can be executed via
 
