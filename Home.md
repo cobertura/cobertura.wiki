@@ -17,10 +17,10 @@ Cobertura can be executed via
 If you would like to learn how cobertura line coverage works, please visit:
 [Line Coverage Explained](https://github.com/cobertura/cobertura/wiki/line-coverage-explained) wiki page.
 
-## Cool companies!
-If you are a company that uses cobertura, we would like to thank you by adding an image of your company logo to our wiki page!
+## The Cobertura ecosystem
+If you are a company or project that uses Cobertura or a project that spreads the use of Cobertura by making it accessible as plugin to development tools, we would like to thank you by listing you on and adding an image of your company logo to our wiki page!
 
-[Companies who use cobertura](https://github.com/cobertura/cobertura/wiki/Projects-Companies-that-use-cobertura)
+[The Cobertura ecosystem](https://github.com/cobertura/cobertura/wiki/Projects-Companies-that-use-cobertura)
 
 ## The future of cobertura
 [Roadmap](https://github.com/cobertura/cobertura/wiki/Roadmap)
