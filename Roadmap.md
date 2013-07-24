@@ -36,3 +36,6 @@ The website could use a more modern look-and-feel. (Done: Steve)
 
 ### Adding github service hook
 It would be cool to add a new github service hook for cobertura code coverage results. When viewing an individual file you can see the code coverage results for the latest build. Where there are the options Edit, Raw, Blame, History and Delete we could add a new Coverage button. This will allow for people of open source projects to view the coverage and see if certain areas of code are being executed or not. However this will require that the cobertura results be committed also. Thoughts or suggestions?
+
+### Update HTML Report
+Currently the html reporting looks "old" and could use a revamp. If possible I would like to add either a java to html generator, or another method (One that I am not thinking of) for generating the results.
