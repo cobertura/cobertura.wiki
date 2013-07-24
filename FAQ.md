@@ -10,6 +10,7 @@ Cobertura is currently developed by
 * Steven Christou
 
 with help from other supporters of open source development. 
+
 You may also be interested on some facts about Cobertura analyzed by [Ohloh](https://www.ohloh.net/p/cobertura)
 See the COPYRIGHT file distributed with Cobertura for the full list of contributors.
 
