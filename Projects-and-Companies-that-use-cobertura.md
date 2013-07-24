@@ -4,13 +4,13 @@ We are gathering a list of anyone that is currently using cobertura for code cov
 
 
 ### Cobertura Maven Plugin
-Adds Maven goals to run Cobertura. Documentation and details can be found here
+Adds Maven goals to run Cobertura. Documentation and details can be found [here](http://mojo.codehaus.org/cobertura-maven-plugin/)
 
 ### Cobertura Jenkins Plugin
-Runs Cobertura on Jenkins CI jobs. Check it here
+Runs Cobertura on Jenkins CI jobs. Check it [here](https://github.com/jenkinsci/cobertura-plugin)
 
 ### eCobertura - Eclipse Plugin for Cobertura
-Allows to launch applications or tests in Cobertura covered mode within Eclipse. Displays coverage data on Eclipse IDE code. Check the website
+Allows to launch applications or tests in Cobertura covered mode within Eclipse. Displays coverage data on Eclipse IDE code. Check [the website](http://ecobertura.johoop.de/)
 
 ### Gradle Cobertura plugins
-Gradle Cobertura plugins are listed on Gradle's wiki.
+Gradle Cobertura plugins are listed on [Gradle's wiki](http://wiki.gradle.org/display/GRADLE/Plugins#Plugins-CoberturaPlugin).
