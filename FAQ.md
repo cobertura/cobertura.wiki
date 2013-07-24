@@ -9,13 +9,16 @@ Cobertura is based on jcoverage, which was created by jcoverage ltd. Cobertura w
 Cobertura is currently developed by
 * Steven Christou
 
+You may also be interested on some facts about Cobertura analyzed by [Ohloh](https://www.ohloh.net/p/cobertura)
 With help from other supporters of open source development. See the COPYRIGHT file distributed with Cobertura for the full list of contributors.
 
 ### Can I help?
-Yes! Just check out the most recent code from our Subversion repository and start hacking. Please try to follow the same naming, coding and formatting conventions as the rest of Cobertura. Patches can be submitted to our patch tracker.
+Yes! Just check out the most recent code from our [Git repository](https://github.com/cobertura/cobertura) and start hacking. Some ideas on how to contribute are detailed on [this page](https://github.com/cobertura/cobertura/wiki/How-to-contribute)
+Please try to follow the same naming and coding conventions as the rest of Cobertura. 
+To ensure same formatting, we use a Maven plugin which will format the files when code is built.
 
 ### Who should I contact with questions?
-Please use the cobertura-devel mailing list for all questions. This way the entire community can benefit from the answers.
+Please use the [cobertura-devel mailing list](http://sourceforge.net/p/cobertura/mailman/?source=navbar) for all questions. This way the entire community can benefit from the answers.
 
 ### Why should I use Cobertura instead of one of the other code coverage tools?
 We think Cobertura produces the prettiest output. Pretty output means it's easy to read. Easy to read means you waste less time figuring out where to add test coverage. We also think Cobertura is easy to get running.
@@ -35,7 +38,6 @@ Cobertura should work on any platform with with Java 5 or newer. The Cobertura d
 
 ### What is code complexity and why should I care about it?
 McCabe's cyclomatic code complexity algorithm is used to determine how "complex" a given piece of code is. As code becomes more complex, it becomes more error prone. If a class has a high complexity number, then that class is a good target for additional test coverage.
-
 
 ## Usage
 
@@ -89,4 +91,5 @@ try {
 We are looking for a better alternative to this. Feel free to send us your suggestions.
 
 ### Cobertura Annotations
-There have been several questions as to how the new cobertura annotations can be utilized by everyone. Here is a simple wiki page on how to implement this new feature https://github.com/cobertura/cobertura/wiki/Coverage-Annotations . (Note: This is available in cobertura 2.0 and above).  
+There have been several questions as to how the new cobertura annotations can be utilized by everyone. Here is a [simple wiki](https://github.com/cobertura/cobertura/wiki/Coverage-Annotations) page on how to implement this new feature. 
+(Note: This feature is available in cobertura 2.0 and above).
