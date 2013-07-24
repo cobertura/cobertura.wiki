@@ -9,8 +9,9 @@ Cobertura is based on jcoverage, which was created by jcoverage ltd. Cobertura w
 Cobertura is currently developed by
 * Steven Christou
 
+with help from other supporters of open source development. 
 You may also be interested on some facts about Cobertura analyzed by [Ohloh](https://www.ohloh.net/p/cobertura)
-With help from other supporters of open source development. See the COPYRIGHT file distributed with Cobertura for the full list of contributors.
+See the COPYRIGHT file distributed with Cobertura for the full list of contributors.
 
 ### Can I help?
 Yes! Just check out the most recent code from our [Git repository](https://github.com/cobertura/cobertura) and start hacking. Some ideas on how to contribute are detailed on [this page](https://github.com/cobertura/cobertura/wiki/How-to-contribute)
