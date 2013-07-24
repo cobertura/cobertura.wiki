@@ -4,7 +4,7 @@ Dream about how Cobertura could be! Drop us ideas about new Cobertura features a
 ### Do you have just some free minutes?
 * Contribute by fixing Findbugs and PMD issues
 * Add tests
-* Document code!
+* Document code! Cobertura code has little javadocs, which makes it difficult for new people to get quickly involved in the project. Documenting code is a great way to learn and help others.
 * Help us fixing bugs
 * Implement new features
 
