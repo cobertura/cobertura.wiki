@@ -1,4 +1,5 @@
 Cobertura is a free Java code coverage reporting tool. It is based on jcoverage 1.0.5. 
+
 Since 2.0.0, Cobertura versions follow the [Semantic versioning guidelines](http://semver.org/).
 
 ## Get the latest release!
