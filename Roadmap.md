@@ -3,20 +3,8 @@ These items will be released in future versions of cobertura.
 ### Default Coverage Annotation
 In 2.0 we introduce annotations for cobertura to ignore instrumenting. By default we want to set at least one annotation (something like @CoberturaIgnoreInstrument), that way people will not need to specify the annotation argument. (In Progress: Steve)
 
-### Maven migration
-Migrate project from Ant to Maven. (Done: Jose Rozanec and Steve)
-
-### Github page fixup
-Fix the github page to have a README.md file that looks nice. (Done: Jose Rozanec)
-
 ### Adding JDK 8 junit (lambda expression)
 We should get a jump start on this as it is critical to migrate to the latest version. (This might require us changing our ASM version to 5.0 which is still in alpha stage).
-
-### Adding JDK 6/5 junit
-I want to make sure that cobertura does not break backward compatibility and works on JDK 6 and 5 if possible. (Done: Steve)
-
-### Adding Findbugs/PMD/CPD
-These tools should help with removing potential bugs or bad code. (Done: Jose Rozanec)
 
 ### Minor junit cleanup
 The junits I wrote were kind of ugly and could use a cleanup. Currently I have entire .java and .groovy files stored as strings and written to files. When we switch to maven I would like this to change and we instead create those files in the test/resources folder instead and make them available. Also hopefully remove any ugly code I have that is specific for my local environment. I believe I have the default tempDir set to "/tmp" which is *nix only. (In Progress: Steve)
@@ -31,11 +19,25 @@ Currently we store all the cobertura results as an int array and it keeps track 
 ### Quiet mode
 Adding a -q tag would set cobertura to not output anything. It has been requested multiple times and I think that it is not a bad feature. This will be available for all targets (instrument, report, merge, etc.) In some locations we are doing System.println which should be changed to use loggers. I believe we need to write a custom logger and not use the log4j api to remove any dependencies in the log4j jar. Worst possible situation we could do System.setOut|Error to a random or null PrintStream, or redirect to a file.
 
-### Make cleaner website
-The website could use a more modern look-and-feel. (Done: Steve)
-
 ### Adding github service hook
 It would be cool to add a new github service hook for cobertura code coverage results. When viewing an individual file you can see the code coverage results for the latest build. Where there are the options Edit, Raw, Blame, History and Delete we could add a new Coverage button. This will allow for people of open source projects to view the coverage and see if certain areas of code are being executed or not. However this will require that the cobertura results be committed also. Thoughts or suggestions?
 
 ### Update HTML Report
 Currently the html reporting looks "old" and could use a revamp. If possible I would like to add either a java to html generator, or another method (One that I am not thinking of) for generating the results.
+
+
+## Finished Items
+### Maven migration
+Migrate project from Ant to Maven. (Done: Jose Rozanec and Steve)
+
+### Github page fixup
+Fix the github page to have a README.md file that looks nice. (Done: Jose Rozanec)
+
+### Make cleaner website
+The website could use a more modern look-and-feel. (Done: Steve)
+
+### Adding JDK 6/5 junit
+I want to make sure that cobertura does not break backward compatibility and works on JDK 6 and 5 if possible. (Done: Steve)
+
+### Adding Findbugs/PMD/CPD
+These tools should help with removing potential bugs or bad code. (Done: Jose Rozanec)
