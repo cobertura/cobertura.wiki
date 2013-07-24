@@ -19,9 +19,7 @@ If you would like to learn how Cobertura coverage works, please visit:
 [Line Coverage Explained](https://github.com/cobertura/cobertura/wiki/line-coverage-explained) wiki page.
 
 ## The Cobertura ecosystem
-If you are a company or project that uses Cobertura or a project that spreads the use of Cobertura by making it accessible as plugin to development tools, we would like to thank you by listing you on and adding an image of your company logo to our wiki page!
-
-[The Cobertura ecosystem](https://github.com/cobertura/cobertura/wiki/Projects-Companies-that-use-cobertura)
+If you are a company or project that uses Cobertura or a project that spreads the use of Cobertura by making it accessible as plugin to development tools, we would like to thank you by listing you on and adding an image of your company logo to our wiki page! Check the [Cobertura ecosystem](https://github.com/cobertura/cobertura/wiki/Projects-Companies-that-use-cobertura)
 
 ## Roadmap - The Future of Cobertura
 [Roadmap](https://github.com/cobertura/cobertura/wiki/Roadmap)
