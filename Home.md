@@ -1,6 +1,9 @@
-## Get the latest release
+## Get the latest release!
 You can download it from [here](https://sourceforge.net/projects/cobertura/files/cobertura/)
 Working with Maven, Ivy? Check the code snippet [here](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22net.sourceforge.cobertura%22%20AND%20a%3A%22cobertura%22)
+
+## Subscribe to our mailing lists!
+Join the discussion! Check our mailing lists [here](http://sourceforge.net/p/cobertura/mailman/?source=navbar) to keep up to date, share your experience and get feedback for issues if needed.
 
 ## Contribute!
 Check [how to contribute to Cobertura](https://github.com/cobertura/cobertura/wiki/How-to-contribute)
