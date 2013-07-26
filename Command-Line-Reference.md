@@ -3,7 +3,7 @@ Cobertura can be used either from the command line or via ant tasks. You can eve
 ## Instrumenting
 
 ```ini
-cobertura-instrument.bat [--basedir dir] [--datafile file] [--destination dir] [--ignore regex] classes [...]
+cobertura-instrument.bat [--basedir dir] [--datafile file] [--auxClasspath classPath] [--destination dir] [--ignore regex] classes [...]
 ```
 Note: Classes may be specified individually, or as a directory tree containing multiple classes.
 
@@ -13,6 +13,7 @@ Parameter | Required? | Description | Default Value
 --datafile | No | Specify the name of the file to use for storing the metadata about your classes. This is a single file containing serialized Java classes. It contains information about the names of classes in your project, their method names, line numbers, etc. It will be updated as your tests are run, and will be referenced by the Cobertura reporting command. | "cobertura.ser" in the current directory |
 --destination | No | Specify the output directory for the instrumented classes. | If no destination directory is specified, then the uninstrumented classes will be overwritten with their instrumented counterparts. |
 --ignore | No | Specify a regular expression to filter out certain lines of your source code. This is useful for ignoring logging statements, for example. You can have as many <ignore/> statements as you want. | No files are ignored. |
+--auxClasspath | No | Add any classes/jars that cobertura is unable to find during instrumentation.  | No default value. |
 
 Example:
 
