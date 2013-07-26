@@ -106,6 +106,15 @@ Finally adding the annotation to the cobertura-instrument task:
 ```
 Please note that the package and the annotation name are both required in order for cobertura to properly exclude the method.
 
+### Adding auxClasspath
+auxClasspath argument is designed to remove the ClassNotFoundException during instrumentation. See https://github.com/cobertura/cobertura/wiki/FAQ#classnotfoundexception-during-instrumentation for more information on this argument
+
+```xml
+<cobertura-instrument>
+  <auxClasspath path="Test.jar" />
+</cobertura-instrument>
+```
+
 ## Running Tests
 Here's an example call to the JUnit ant task that has been modified to work with Cobertura. Important settings are highlighted in blue.
 
