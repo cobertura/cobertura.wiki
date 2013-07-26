@@ -25,6 +25,9 @@ It would be cool to add a new github service hook for cobertura code coverage re
 ### Update HTML Report
 Currently the html reporting looks "old" and could use a revamp. If possible I would like to add either a java to html generator, or another method (One that I am not thinking of) for generating the results.
 
+### Add badges to HTML/XML reports
+Similar to how travis-ci has the badge that displays current build status, it would be nice to have a tiny coverage badge that displays the coverage of the overall code. (In progress: Steve)
+
 
 ## Finished Items
 ### Maven migration
