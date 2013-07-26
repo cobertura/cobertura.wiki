@@ -95,3 +95,11 @@ We are looking for a better alternative to this. Feel free to send us your sugge
 ### Cobertura Annotations
 There have been several questions as to how the new cobertura annotations can be utilized by everyone. Here is a [simple wiki](https://github.com/cobertura/cobertura/wiki/Coverage-Annotations) page on how to implement this new feature. 
 (Note: This feature is available in cobertura 2.0 and above).
+
+### ClassNotFoundException during instrumentation
+A lot of people have encountered the following exception:
+```
+[cobertura-instrument] WARN instrumentClass, Unable to instrument file /tmp/mypackage/TestClass.class
+[cobertura-instrument] java.lang.RuntimeException: java.lang.ClassNotFoundException: mypackage.MainClass
+```
+This is because during instrumentation in cobertura 2.0, we use ASM to rebuild the .class files. We rebuild the stackmap which is a requirement to be compatible with java 7 and anything after. This does not mean that we recompile the code, however ASM requires that we provide the binaries of the other classes just in case it needs to look up any super methods. To fix this we use an argument called auxClasspath. This allows us to create a custom classloader and will use that along with the current classloader. So only items that need to be included in the auxclasspath are the classes that it can't find. This is similar to how findbugs auxclasspath works. Please see the references pages for how to use auxClasspath.
