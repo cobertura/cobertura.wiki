@@ -18,10 +18,6 @@ Cobertura can be executed via
 * [Command line (Shell, CMD)](https://github.com/cobertura/cobertura/wiki/Command-Line-Reference)
 * [Maven](http://mojo.codehaus.org/cobertura-maven-plugin/plugin-info.html)
 
-## Examining coverage
-If you would like to learn how Cobertura coverage works, please visit:
-[Line Coverage Explained](https://github.com/cobertura/cobertura/wiki/line-coverage-explained) wiki page.
-
 ## The Cobertura ecosystem
 If you are a company or project that uses Cobertura or a project that spreads the use of Cobertura by making it accessible as plugin to development tools, we would like to thank you by listing you on and adding an image of your company logo to our wiki page! Check the [Cobertura ecosystem](https://github.com/cobertura/cobertura/wiki/Projects-and-Companies-that-use-cobertura)
 
@@ -32,3 +28,7 @@ If you are a company or project that uses Cobertura or a project that spreads th
 Please check our [FAQ](https://github.com/cobertura/cobertura/wiki/FAQ)
 If you need support, visit our [Support page](https://github.com/cobertura/cobertura/wiki/Support)
 Visit the FAQ page before creating a bug!
+
+## Some concepts and resources on testing, code coverage and metrics
+### How does Cobertura coverage work?
+* [Line Coverage Explained](https://github.com/cobertura/cobertura/wiki/line-coverage-explained)
