@@ -46,7 +46,7 @@ Note: A lot of people the first time would run into the following issue with PKI
 PKIX Issue:
 If you try to execute ``` mvn release:perform ``` command and it fails with the following exception
 ```
-PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target oss.sonatype.org
-```
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-deploy-plugin:2.7:deploy (default-deploy) on project cobertura-maven-plugin: Failed to deploy artifacts: Could not transfer artifact org.codehaus.mojo:cobertura-maven-plugin:jar:2.6 from/to codehaus-nexus-staging (https://oss.sonatype.org/service/local/staging/deploy/maven2/): sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target -> [Help 1]
+ ```
 Or anything very similar that means that your java trusted certificates list (jsscerts) does not contain an exception for oss.sonatype.org. 
-To resolve this we need to add the oss.sonatype.org certificate to our list of accepted certificates.
+To resolve this we need to add the oss.sonatype.org certificate to our list of accepted certificates. The guide below will show you how to do that with the help of portecle. First download http://portecle.sourceforge.net/, an open source java key managing tool. First go to https://oss.sonatype.org/service/local/staging/deploy/maven2 via a web browser and export the certificate. Next open portecle and go to File > Open keystore file and open your keystore file. If you do not know where it is or would like to create a new one then go to File > New Keystore File and select .jks file. Once the file is open go to Tools > Import Trusted Certificate. Next find your certificate that was just downloaded with your browser. Finally go to File > Save keystore and you are finished. Re-run the command and everything should be clean.
