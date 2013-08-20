@@ -32,3 +32,6 @@ Visit the FAQ page before creating a bug!
 ## Some concepts and resources on testing, code coverage and metrics
 ### How does Cobertura coverage work?
 * [Line Coverage Explained](https://github.com/cobertura/cobertura/wiki/line-coverage-explained)
+
+### Some good resources
+* [On Unit Testing and Coverage](http://code54.com/blog/2013/03/12/on-unit-testing.html)
