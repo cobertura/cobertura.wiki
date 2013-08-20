@@ -34,4 +34,5 @@ Visit the FAQ page before creating a bug!
 * [Line Coverage Explained](https://github.com/cobertura/cobertura/wiki/line-coverage-explained)
 
 ### Some good resources
-* [On Unit Testing and Coverage](http://code54.com/blog/2013/03/12/on-unit-testing.html)
+* [Test coverage](http://martinfowler.com/bliki/TestCoverage.html), by Martin Fowler
+* [On Unit Testing and Coverage](http://code54.com/blog/2013/03/12/on-unit-testing.html), by Fernando Dobladez
