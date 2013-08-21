@@ -1,5 +1,7 @@
 ## How to contribute?
 Dream about how Cobertura could be! Drop us ideas about new Cobertura features and improvements to the mailing list!
+* if submitting patches, always provide a test about it.
+* if thinking about new features, consider value it delivers to the project and in which cases it would be useful. Focus on value.
 
 ### Do you have just some free minutes?
 * Contribute by fixing Findbugs and PMD issues
