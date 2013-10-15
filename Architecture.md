@@ -2,14 +2,14 @@ On this page we describe architecture principles that should drive Cobertura dev
 
 ## Some considerations
 * Cobertura should work as a library: 
-** should have an interface to expose functionality. A DSL is created for this purpose.
-** should be extensible. Users should be able to implement and easily use their own metrics and report formats.
-** must be decoupled from specific technologies to access it (ex.: Ant). Those technologies should use Cobertura's DSL.
+ * should have an interface to expose functionality. A DSL is created for this purpose.
+ * should be extensible. Users should be able to implement and easily use their own metrics and report formats.
+ * must be decoupled from specific technologies to access it (ex.: Ant). Those technologies should use Cobertura's DSL.
 
 * Cobertura responsibilities are:
-** perform code instrumentation, to be able to gather information about code coverage
-** expose code coverage information and metrics in reports
+ * perform code instrumentation, to be able to gather information about code coverage
+ * expose code coverage information and metrics in reports
 
 * Cobertura should not care about:
-** code compilation
-** running tests
+ * code compilation
+ * running tests
