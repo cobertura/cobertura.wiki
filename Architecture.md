@@ -1,0 +1,8 @@
+On this page we describe current Cobertura architecture and the architecture we expect. 
+
+## Some considerations
+Cobertura should work as a library: 
+* should have an interface to expose functionality. A DSL is created for this purpose.
+* should be extensible. Users should be able to implement and easily use their own metrics and report formats.
+* must be decoupled from specific technologies to access it (ex.: Ant). Those technologies should use Cobertura's DSL.
+
