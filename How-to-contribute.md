@@ -1,5 +1,6 @@
 ## How to contribute?
 Dream about how Cobertura could be! Drop us ideas about new Cobertura features and improvements to the mailing list!
+* check [Cobertura Architecture page](https://github.com/cobertura/cobertura/wiki/Architecture), so that your contribution aligns with those principles. If you have better ideas, discuss and submit them!
 * if submitting patches, always provide a test about it.
 * if thinking about new features, consider value it delivers to the project and in which cases it would be useful. Focus on value.
 
