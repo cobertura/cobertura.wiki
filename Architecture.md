@@ -13,3 +13,6 @@ On this page we describe architecture principles that should drive Cobertura dev
 * Cobertura should not care about:
  * code compilation
  * running tests
+
+## Diagrams
+(currently no diagrams are available)
