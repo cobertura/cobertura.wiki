@@ -1,4 +1,7 @@
-These items will be released in future versions of cobertura.
+These items will be released in future versions of Cobertura. 
+
+We would like to hear _your_ opinion and ideas! To discuss this and other items, please check the [issues list](https://github.com/cobertura/cobertura/issues).
+
 ## Cobertura (2.1.0)
 ### Create Cobertura DSL
 Introducing a DSL to perform tasks allows us to decouple Cobertura functionality from Ant. This way we also provide a direct interface to other tools, such as Maven plugins, providing greater flexibility and leading to cleaner implementations.
@@ -8,13 +11,13 @@ Example: currently Cobertura Maven plugin executes Cobertura invoking its Ant ta
 (In progress: Jose Rozanec)
 
 ### Default Coverage Annotation
-In 2.0 we introduce annotations for cobertura to ignore instrumenting. By default we want to set at least one annotation (something like @CoberturaIgnoreInstrument), that way people will not need to specify the annotation argument. (In Progress: Steve)
+In 2.0 we introduce annotations for cobertura to ignore instrumenting. By default we want to set at least one annotation (something like @CoberturaIgnoreInstrument), that way people will not need to specify the annotation argument. (In Progress: Steve Christou)
 
 ### Adding JDK 8 junit (lambda expression)
 We should get a jump start on this as it is critical to migrate to the latest version. (This might require us changing our ASM version to 5.0 which is still in alpha stage).
 
-### Minor junit cleanup
-The junits I wrote were kind of ugly and could use a cleanup. Currently I have entire .java and .groovy files stored as strings and written to files. When we switch to maven I would like this to change and we instead create those files in the test/resources folder instead and make them available. Also hopefully remove any ugly code I have that is specific for my local environment. I believe I have the default tempDir set to "/tmp" which is *nix only. (In Progress: Steve)
+### Minor tests cleanup
+The JUnit tests are kind of ugly and we should do some cleanup. Currently we have entire .java and .groovy files stored as strings and written to files. Instead of creating them, we should have those files in the test/resources folder and use them when needed. Code that is specific to certain environment should also be removed. Default tempDir "/tmp" should be changed to some "${project_home}/target/tmp", so that those files get removed on Mavens lifecycle. (In Progress: Steve Christou)
 
 ### Ability to enable/disable code complexity calculator.
 It would be nice to give people the option to add/remove the complexity calculator, that way on a report, they do not need to encounter any parsing exceptions that occur from javancss or javacc.
@@ -26,28 +29,27 @@ Currently we store all the cobertura results as an int array and it keeps track 
 ### Quiet mode
 Adding a -q tag would set cobertura to not output anything. It has been requested multiple times and I think that it is not a bad feature. This will be available for all targets (instrument, report, merge, etc.) In some locations we are doing System.println which should be changed to use loggers. I believe we need to write a custom logger and not use the log4j api to remove any dependencies in the log4j jar. Worst possible situation we could do System.setOut|Error to a random or null PrintStream, or redirect to a file.
 
-### Adding github service hook
+### Add github service hook
 It would be cool to add a new github service hook for cobertura code coverage results. When viewing an individual file you can see the code coverage results for the latest build. Where there are the options Edit, Raw, Blame, History and Delete we could add a new Coverage button. This will allow for people of open source projects to view the coverage and see if certain areas of code are being executed or not. However this will require that the cobertura results be committed also. Thoughts or suggestions?
 
 ### Update HTML Report
-Currently the html reporting looks "old" and could use a revamp. If possible I would like to add either a java to html generator, or another method (One that I am not thinking of) for generating the results.
+Currently the html reporting looks "old" and could use a revamp. If possible I would like to add either a java to html generator, or another method for generating the results.
 
 ### Add badges to HTML/XML reports
-Similar to how travis-ci has the badge that displays current build status, it would be nice to have a tiny coverage badge that displays the coverage of the overall code. (In progress: Steve)
-
+Similar to how travis-ci has the badge that displays current build status, it would be nice to have a tiny coverage badge that displays the coverage of the overall code. (In progress: Steve Christou)
 
 ## Finished Items
 ### Maven migration
-Migrate project from Ant to Maven. (Done: Jose Rozanec and Steve)
+Migrate project from Ant to Maven. (Done: Jose Rozanec and Steve Christou)
 
 ### Github page fixup
 Fix the github page to have a README.md file that looks nice. (Done: Jose Rozanec)
 
 ### Make cleaner website
-The website could use a more modern look-and-feel. (Done: Steve)
+The website could use a more modern look-and-feel. (Done: Steve Christou)
 
-### Adding JDK 6/5 junit
-I want to make sure that cobertura does not break backward compatibility and works on JDK 6 and 5 if possible. (Done: Steve)
+### Add JDK 6/5 JUnit
+I want to make sure that cobertura does not break backward compatibility and works on JDK 6 and 5 if possible. (Done: Steve Christou)
 
-### Adding Findbugs/PMD/CPD
+### Add Findbugs/PMD/CPD
 These tools should help with removing potential bugs or bad code. (Done: Jose Rozanec)
