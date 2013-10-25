@@ -13,7 +13,7 @@ Example: currently Cobertura Maven plugin executes Cobertura invoking its Ant ta
 ### Default Coverage Annotation
 In 2.0 we introduce annotations for cobertura to ignore instrumenting. By default we want to set at least one annotation (something like @CoberturaIgnoreInstrument), that way people will not need to specify the annotation argument. (In Progress: Steve Christou)
 
-### Adding JDK 8 junit (lambda expression)
+### Add JDK 8 JUnit (lambda expression)
 We should get a jump start on this as it is critical to migrate to the latest version. (This might require us changing our ASM version to 5.0 which is still in alpha stage).
 
 ### Minor tests cleanup
