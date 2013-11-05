@@ -16,3 +16,15 @@ On this page we describe architecture principles that should drive Cobertura dev
 
 ## Diagrams
 (currently no diagrams are available)
+
+## Cobertura DSL
+Below we provide an example on how to use Cobertura DSL. 
+
+```
+Arguments arguments = new ArgumentsBuilder()
+        .setBaseDirectory(baseDir)
+        .setDataFile(dataFile)
+        .setDestinationDirectory(destDir)
+        .build();
+new Cobertura(arguments).instrumentCode().saveProjectData();
+```
