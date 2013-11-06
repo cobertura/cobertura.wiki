@@ -3,6 +3,9 @@ These items will be released in future versions of Cobertura.
 We would like to hear _your_ opinion and ideas! To discuss this and other items, please check the [issues list](https://github.com/cobertura/cobertura/issues).
 
 ## Cobertura (2.1.0)
+### Add better support for scala
+I see that scala is growing language and it is very powerful. It also uses the JVM, so the byte code is the same, however it would be nice to have test units that test scala code coverage better. Any assistance on this would be a great help. Currently I would like to transfer my current test unit framework over to testing framework for scala as it allows for very quick test unit writing.
+
 ### Create Cobertura DSL
 Introducing a DSL to perform tasks allows us to decouple Cobertura functionality from Ant. This way we also provide a direct interface to other tools, such as Maven plugins, providing greater flexibility and leading to cleaner implementations.
  
@@ -53,6 +56,3 @@ I want to make sure that cobertura does not break backward compatibility and wor
 
 ### Add Findbugs/PMD/CPD
 These tools should help with removing potential bugs or bad code. (Done: Jose Rozanec)
-
-### Add better support for scala
-I see that scala is growing language and it is very powerful. It also uses the JVM, so the byte code is the same, however it would be nice to have test units that test scala code coverage better. Any assistance on this would be a great help. Currently I would like to transfer my current test unit framework over to testing framework for scala as it allows for very quick test unit writing.
