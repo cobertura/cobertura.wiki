@@ -53,3 +53,6 @@ I want to make sure that cobertura does not break backward compatibility and wor
 
 ### Add Findbugs/PMD/CPD
 These tools should help with removing potential bugs or bad code. (Done: Jose Rozanec)
+
+### Add better support for scala
+I see that scala is growing language and it is very powerful. It also uses the JVM, so the byte code is the same, however it would be nice to have test units that test scala code coverage better. Any assistance on this would be a great help. Currently I would like to transfer my current test unit framework over to testing framework for scala as it allows for very quick test unit writing.
