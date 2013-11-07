@@ -9,7 +9,7 @@ Introducing a DSL to perform tasks allows us to decouple Cobertura functionality
  
 Example: currently Cobertura Maven plugin executes Cobertura invoking its Ant tasks, which recompile the code, rerun the tests and create the reports. Providing a DSL, the plugin could perform the instrumentation after a Maven compilation is performed, as well as create the reports after the tests were run. This means that compilations and tests would be run just once, shortening build time. 
 
-(In progress: Jose Rozanec)
+(Done: Jose Rozanec)
 
 ### Default Coverage Annotation
 In 2.0 we introduce annotations for cobertura to ignore instrumenting. By default we want to set at least one annotation (something like @CoberturaIgnoreInstrument), that way people will not need to specify the annotation argument. (In Progress: Steve Christou)
