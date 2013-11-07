@@ -41,7 +41,9 @@ Similar to how travis-ci has the badge that displays current build status, it wo
 
 ### Add better support for JVM languages
 Cobertura works on JVM bytecode. Currently there are several fast growing languages, as Scala. We would like to be able to produce accurate reports for other JVM languages, not just Java.
-I see that scala is growing language and it is very powerful. It also uses the JVM, so the byte code is the same, however it would be nice to have test units that test scala code coverage better. Any assistance on this would be a great help. Currently I would like to transfer my current test unit framework over to testing framework for scala as it allows for very quick test unit writing.
+Since all instrumentation data is stored in the ProjectData object, we can create a Report and some strategy per JVM language to interpret the information at the ProjectData and map it to the corresponding source code.
+
+We may try providing support for Scala, which is a fast growing language.
 
 ## Finished Items
 ### Maven migration
