@@ -43,7 +43,7 @@ Similar to how travis-ci has the badge that displays current build status, it wo
 Cobertura works on JVM bytecode. Currently there are several fast growing languages, as Scala. We would like to be able to produce accurate reports for other JVM languages, not just Java.
 Since all instrumentation data is stored in the ProjectData object, we can create some object containing data about coverage, complexity and source code. The creation of this kind of object should be of some strategy per JVM language, which would be able to interpret how do the .class files reported at ProjectData map to the corresponding source code.
 
-This kind of object may be called GenericReport, since it holds all information about the project, and does not match a specific format. Strategies can be provided to translate its information into a specific format (ex.: html, xml, etc.)
+This kind of object may be called GenericReport, since it holds all information about the project, and does not match a specific format. Strategies can be provided to translate its information into a specific format (ex.: html, xml, etc.). Some ideas for this were prototyped at [this fork](https://github.com/code54/cobertura-chocolate).
 
 We may try providing support for Scala, which is a fast growing language.
 
