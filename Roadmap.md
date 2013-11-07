@@ -41,7 +41,7 @@ Similar to how travis-ci has the badge that displays current build status, it wo
 
 ### Add better support for JVM languages
 Cobertura works on JVM bytecode. Currently there are several fast growing languages, as Scala. We would like to be able to produce accurate reports for other JVM languages, not just Java.
-Since all instrumentation data is stored in the ProjectData object, we can create a Report and some strategy per JVM language to interpret the information at the ProjectData and map it to the corresponding source code.
+Since all instrumentation data is stored in the ProjectData object, we can create some object containing data about coverage, complexity and source code. The creation of this kind of object should be of some strategy per JVM language, which would be able to interpret how do the .class files reported at ProjectData map to the corresponding source code.
 
 We may try providing support for Scala, which is a fast growing language.
 
