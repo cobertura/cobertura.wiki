@@ -56,8 +56,8 @@ Example:
 <delete file="cobertura.ser" />
 
 <cobertura-instrument todir="${instrumented.dir}">
-	<includeClasses regex=".*" />
-	<excludeClasses regex=".*\.Test.*" />
+	<includeclasses regex=".*" />
+	<excludeclasses regex=".*\.Test.*" />
 
 	<instrumentationClasspath>
 		<path refid="test.classpath" />
