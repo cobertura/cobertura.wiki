@@ -82,6 +82,7 @@ package foo.bar;
 public @interface CoberturaIgnore{}
 ```
 A simple one like this is good enough. Next we want to add this to each method we want excluded. Please note this does WILL NOT work at the class level:
+
 WILL WORK:
 ```java
 public class Foo {
