@@ -18,7 +18,8 @@ On this page we describe architecture principles that should drive Cobertura dev
 (currently no diagrams are available)
 
 ## Cobertura DSL
-Below we provide an example on how to use Cobertura DSL. Beware! Cobertura is licensed under GNU GPL v2. If using the DSL, you should use the same license. Otherwise consider interacting via CLI.
+Below we provide an example on how to use Cobertura DSL. 
+**Beware!** Cobertura is licensed under GNU GPL v2. If using the DSL, you should use the same license. Otherwise consider interacting via CLI.
 
 ```
 Arguments arguments = new ArgumentsBuilder()
