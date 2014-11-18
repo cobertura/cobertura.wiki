@@ -23,6 +23,7 @@ Check [how to contribute to Cobertura](https://github.com/cobertura/cobertura/wi
 Cobertura can be executed via
 * [Ant](https://github.com/cobertura/cobertura/wiki/Ant-Task-Reference)
 * [Command line (Shell, CMD)](https://github.com/cobertura/cobertura/wiki/Command-Line-Reference)
+* [Gradle](https://github.com/stevesaliman/gradle-cobertura-plugin/blob/master/usage.md)
 * [Maven](http://mojo.codehaus.org/cobertura-maven-plugin/plugin-info.html)
 
 ## Cobertura ecosystem
