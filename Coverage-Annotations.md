@@ -11,15 +11,8 @@ public @interface CoverageIgnore{
 }
 ```
 
-This creates the ```@CoverageIgnore ``` annotation which allows for insertion of this annotation for any java method or class.
+This creates the ```@CoverageIgnore ``` annotation which allows for insertion of this annotation for java methods only (classes are not supported).
 
-```java
-@CoverageIgnore
-public class Foo {
-...
-}
-```
-Or
 ```java
 public class Foo {
   @CoverageIgnore
