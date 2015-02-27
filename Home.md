@@ -7,7 +7,7 @@ Please check the [Architecture page](https://github.com/cobertura/cobertura/wiki
 ## Get involved!
 ### Check the latest release!
 You can download it from [here](https://sourceforge.net/projects/cobertura/files/cobertura/)
-Working with Maven, Ivy? Check the code snippet [here](http://mvnrepository.com/artifact/cobertura/cobertura)
+Working with Maven, Ivy? Check the code snippet [here](http://mvnrepository.com/artifact/net.sourceforge.cobertura/cobertura)
 
 ### Subscribe to our mailing lists!
 Join the discussion! Check our mailing lists [here](http://sourceforge.net/p/cobertura/mailman/?source=navbar) to keep up to date, share your experience and get feedback for issues if needed.
