@@ -41,6 +41,14 @@ Note: A lot of people the first time would run into the following issue with PKI
 
 
 
+### Post release tasks
+
+After the release is done using Maven there are a few additional tasks that needs to be done as well:
+
+* Publish the binaries to SourceForge files at http://sourceforge.net/projects/cobertura/files/cobertura/
+* Update the version on the site at http://cobertura.github.io/cobertura/ by editing and committing the files in the gh-pages branch on GitHub https://github.com/cobertura/cobertura/tree/gh-pages
+
+
 
 ### Troubleshoot
 PKIX Issue:
