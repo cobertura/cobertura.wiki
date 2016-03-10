@@ -62,3 +62,6 @@ I want to make sure that cobertura does not break backward compatibility and wor
 
 ### Add Findbugs/PMD/CPD
 These tools should help with removing potential bugs or bad code. (Done: Jose Rozanec)
+
+### Add JSON output
+Cobertura reports coverage with HTML and XML, however not JSON format. It would be nice to have cobertura also report in JSON format.
