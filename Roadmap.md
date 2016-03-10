@@ -47,6 +47,9 @@ This kind of object may be called GenericReport, since it holds all information 
 
 We may try providing support for Scala, which is a fast growing language.
 
+### Add JSON output
+Cobertura reports coverage with HTML and XML, however not JSON format. It would be nice to have cobertura also report in JSON format.
+
 ## Finished Items
 ### Maven migration
 Migrate project from Ant to Maven. (Done: Jose Rozanec and Steve Christou)
@@ -62,6 +65,3 @@ I want to make sure that cobertura does not break backward compatibility and wor
 
 ### Add Findbugs/PMD/CPD
 These tools should help with removing potential bugs or bad code. (Done: Jose Rozanec)
-
-### Add JSON output
-Cobertura reports coverage with HTML and XML, however not JSON format. It would be nice to have cobertura also report in JSON format.
