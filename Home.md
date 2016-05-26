@@ -36,4 +36,4 @@ If you are a company or project that uses Cobertura or a project that spreads th
 
 ### Some articles
 * [Test coverage](http://martinfowler.com/bliki/TestCoverage.html), by Martin Fowler
-* [On Unit Testing and Coverage](http://code54.com/blog/2013/03/12/on-unit-testing.html), by Fernando Dobladez
+* [On Unit Testing and Coverage](http://code54.com/blog/2013-03-12-on-unit-testing.html), by Fernando Dobladez
