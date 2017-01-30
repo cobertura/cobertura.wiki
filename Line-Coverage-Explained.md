@@ -39,7 +39,7 @@ if (x == 0) {
 * In the situtation above, let us say we pass in a value of 0 the first time and 1 the second time. This is the coverage:
 ![](images/s21.png)
 
-As you can tell the middle if statement gets executed, however it has a read marker because the if statement never is -1.
+As you can tell the middle if statement gets executed, however it has a red marker because the if statement never is -1.
 
 ## Scenario 3 - One line if statements
 ```java
