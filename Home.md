@@ -6,14 +6,13 @@ Please check the [Architecture page](https://github.com/cobertura/cobertura/wiki
 
 ## Get involved!
 ### Check the latest release!
-You can download it from [here](https://sourceforge.net/projects/cobertura/files/cobertura/)
-Working with Maven, Ivy? Check the code snippet [here](http://mvnrepository.com/artifact/net.sourceforge.cobertura/cobertura)
+You can download it from [here](https://sourceforge.net/projects/cobertura/files/cobertura/). Working with Maven, Ivy? Check the code snippet [here](http://mvnrepository.com/artifact/net.sourceforge.cobertura/cobertura).
 
 ### Subscribe to our mailing lists!
 Join the discussion! Check our mailing lists [here](http://sourceforge.net/p/cobertura/mailman/?source=navbar) to keep up to date, share your experience and get feedback for issues if needed.
 
 ### Report us issues and bugs!
-Did you find some bugs? Do you need support? Please check our [FAQ](https://github.com/cobertura/cobertura/wiki/FAQ) and visit our [Support page](https://github.com/cobertura/cobertura/wiki/Support)
+Did you find some bugs? Do you need support? Please check our [FAQ](https://github.com/cobertura/cobertura/wiki/FAQ) and visit our [Support page](https://github.com/cobertura/cobertura/wiki/Support).
 Visit the FAQ page before creating a bug!
 
 ### Contribute!
@@ -28,7 +27,7 @@ Cobertura can be executed via
 
 ## Cobertura ecosystem
 An ecosystem is a conjunction of components, that interact like a system. At Cobertura we want to apply this concept. 
-If you are a company or project that uses Cobertura or a project that spreads the use of Cobertura by making it accessible as plugin to development tools, we would like to thank you by listing you and adding an image of your company logo to our wiki page! Check the [Cobertura ecosystem](https://github.com/cobertura/cobertura/wiki/Projects-and-Companies-that-use-cobertura)
+If you are a company or project that uses Cobertura or a project that spreads the use of Cobertura by making it accessible as plugin to development tools, we would like to thank you by listing you and adding an image of your company logo to our wiki page! Check the [Cobertura ecosystem](https://github.com/cobertura/cobertura/wiki/Projects-and-Companies-that-use-cobertura).
 
 ## Concepts & Resources on testing, code coverage and metrics
 ### How does Cobertura coverage work?
