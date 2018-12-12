@@ -1,1 +1,0 @@
-Ho Ho! how to plugin in eclipse.
