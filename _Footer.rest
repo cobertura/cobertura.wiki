@@ -1,1 +1,1 @@
-.
+Home: https://github.com/cobertura/cobertura/wiki
